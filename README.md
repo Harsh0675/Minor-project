@@ -27,10 +27,7 @@ A Java/Maven project for managing student records and demonstrating a clean, pac
 
 ## 🚀 Build
 
-Requirements:
-
-- JDK 11+
-- Apache Maven 3.8+
+Requirements: JDK 11+ and Apache Maven 3.8+.
 
 ```bash
 mvn clean package
@@ -49,27 +46,27 @@ packaging:  jar
 
 ## ☁️ Publish to GitHub Packages
 
-The Maven configuration includes GitHub Packages distribution management.
-
-Before publishing, authenticate Maven with a GitHub token that has permission to publish packages. Keep credentials outside the repository and never commit tokens to `pom.xml`, `settings.xml`, or source code.
+The Maven configuration includes GitHub Packages distribution management. Before publishing, authenticate Maven with a GitHub token that has the required package permissions.
 
 ```bash
 mvn deploy
 ```
 
+Keep credentials outside the repository. Never commit tokens to `pom.xml`, `settings.xml`, or source code.
+
 ## 🧱 Project Structure
 
 ```text
 Minor-project/
-├── pom.xml          # Maven configuration
-├── src/              # Java source and resources
-├── target/           # Generated build output
-└── README.md         # Project documentation
+├── pom.xml       # Maven configuration
+├── src/          # Java source and resources
+├── target/       # Generated build output
+└── README.md     # Project documentation
 ```
 
-## 🔐 Security Note
+## 🔐 Security
 
-Do not place real GitHub credentials in project files. Use Maven's local `settings.xml` or another secure credential mechanism for package publishing.
+Use Maven's local `settings.xml` or a secure CI/CD secret store for GitHub authentication. Do not hard-code passwords or access tokens.
 
 ## 📄 License
 
