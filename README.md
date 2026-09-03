@@ -1,62 +1,80 @@
-# Student Management System
+# 🎓 Student Management System
 
-A Java-based Student Management System project.
+A Java/Maven project for managing student records and demonstrating a clean, package-ready Java application structure.
 
-## Installation
+## 📌 Project Overview
 
-### Using Maven
+**Student Management System** is a Java-based academic project focused on organizing student-management functionality in a maintainable Maven project.
 
-Add this dependency to your `pom.xml`:
+### Highlights
 
-```xml
-<dependency>
-    <groupId>com.studentmanagement</groupId>
-    <artifactId>student-management-system</artifactId>
-    <version>1.0.0</version>
-</dependency>
-```
+- Java 11 project configuration
+- Maven build lifecycle
+- JAR packaging
+- Source and Javadoc artifact generation
+- MIT licensing metadata
+- GitHub Package Registry configuration
+- Standard Maven project structure
 
-Configure authentication in your `.m2/settings.xml`:
+## 🛠️ Tech Stack
 
-```xml
-<server>
-    <id>github</id>
-    <username>your-github-username</username>
-    <password>your-github-token</password>
-</server>
-```
+| Technology | Purpose |
+|---|---|
+| Java 11 | Application code |
+| Maven | Build and dependency management |
+| GitHub Packages | Optional Maven artifact publishing |
+| Javadoc | API documentation artifacts |
 
-Add the repository to your `pom.xml`:
+## 🚀 Build
 
-```xml
-<repositories>
-    <repository>
-        <id>github</id>
-        <url>https://maven.pkg.github.com/Harsh0675/Minor-project</url>
-    </repository>
-</repositories>
-```
+Requirements:
 
-## Building
+- JDK 11+
+- Apache Maven 3.8+
 
 ```bash
 mvn clean package
 ```
 
-## Publishing
+The compiled JAR and generated source/Javadoc artifacts are placed in `target/`.
 
-To publish a new version:
+## 📦 Maven Coordinates
 
-1. Update the version in `pom.xml`
-2. Create a new GitHub release
-3. The GitHub Actions workflow will automatically publish the package
+```text
+groupId:    com.studentmanagement
+artifactId: student-management-system
+version:    1.0.0
+packaging:  jar
+```
 
-Or manually publish:
+## ☁️ Publish to GitHub Packages
+
+The Maven configuration includes GitHub Packages distribution management.
+
+Before publishing, authenticate Maven with a GitHub token that has permission to publish packages. Keep credentials outside the repository and never commit tokens to `pom.xml`, `settings.xml`, or source code.
 
 ```bash
 mvn deploy
 ```
 
-## License
+## 🧱 Project Structure
 
-MIT License - see LICENSE file for details
+```text
+Minor-project/
+├── pom.xml          # Maven configuration
+├── src/              # Java source and resources
+├── target/           # Generated build output
+└── README.md         # Project documentation
+```
+
+## 🔐 Security Note
+
+Do not place real GitHub credentials in project files. Use Maven's local `settings.xml` or another secure credential mechanism for package publishing.
+
+## 📄 License
+
+MIT License.
+
+## 👤 Author
+
+**Harsh0675** — [GitHub](https://github.com/Harsh0675)
